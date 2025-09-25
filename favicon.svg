@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" style="enable-background:new 0 0 500 500"
+  viewBox="0 0 500 500">
+  <path d="M9 12h150v150H9V12z" style="fill:#fff2be" />
+  <path d="M9 175h150v150H9V175z" style="fill:#1d9dad" />
+  <path d="M9 338h150v150H9V338z" style="fill:#004c06" />
+  <path d="M175 12h150v150H175V12z" style="fill:#00101a" />
+  <path d="M175 175h150v150H175V175z" style="fill:#4d3f00" />
+  <path d="M175 338h150v150H175V338z" style="fill:#003b6a" />
+  <path d="M341 12h150v150H341V12z" style="fill:#2f5986" />
+  <path d="M341 175h150v150H341V175z" style="fill:#a27c47" />
+  <path d="M341 338h150v150H341V338z" style="fill:#5c5c8f" />
+</svg>
